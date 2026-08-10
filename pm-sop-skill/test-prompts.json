@@ -1,0 +1,90 @@
+{
+  "skill_name": "pm-sop-skill",
+  "source_book": "YES！产品经理 (汤圆/老马, 2011)",
+  "test_prompts": [
+    {
+      "id": "T001",
+      "category": "应调用",
+      "prompt": "我刚入职做产品经理,领导让我先搞清楚自己该做什么,你能帮我梳理一下吗?",
+      "expected_skill": "pm-sop-skill",
+      "expected_outcome": "调用PM-SOP-Skill, 引用三件工作框架和六个根本职责"
+    },
+    {
+      "id": "T002",
+      "category": "应调用",
+      "prompt": "我们公司要从项目型转型为产品型,该怎么搞?",
+      "expected_skill": "pm-sop-skill",
+      "expected_outcome": "调用PM-SOP-Skill SOP-11, 引用RPM四模块和产品管理vs项目管理的区别"
+    },
+    {
+      "id": "T003",
+      "category": "应调用",
+      "prompt": "帮我做一份竞品分析方案",
+      "expected_skill": "pm-sop-skill",
+      "expected_outcome": "调用PM-SOP-Skill SOP-6, 引用竞争者五分类法和二维分类法"
+    },
+    {
+      "id": "T004",
+      "category": "应调用",
+      "prompt": "我们产品部老跟业务部门吵架,怎么办?",
+      "expected_skill": "pm-sop-skill",
+      "expected_outcome": "调用PM-SOP-Skill, 引用鱼水关系和利益之争的两个欲望分析"
+    },
+    {
+      "id": "T005",
+      "category": "应调用",
+      "prompt": "帮我设计一个产品年度策略",
+      "expected_skill": "pm-sop-skill",
+      "expected_outcome": "调用PM-SOP-Skill SOP-4, 引用年度策略四要素"
+    },
+    {
+      "id": "T006",
+      "category": "应调用",
+      "prompt": "产品经理和技术团队沟通总是出问题,有什么方法?",
+      "expected_skill": "pm-sop-skill",
+      "expected_outcome": "调用PM-SOP-Skill, 引用Q95技术人员沟通方法"
+    },
+    {
+      "id": "T007",
+      "category": "不应调用(诱饵)",
+      "prompt": "帮我写一个PRD文档模板",
+      "expected_skill": null,
+      "expected_outcome": "不调用PM-SOP-Skill, 因为SKILL.md明确声明不替代具体文档模板"
+    },
+    {
+      "id": "T008",
+      "category": "不应调用(诱饵)",
+      "prompt": "帮我用敏捷开发方法管理一个Sprint",
+      "expected_skill": null,
+      "expected_outcome": "不调用PM-SOP-Skill, 这是项目管理范畴, 不是产品管理SOP"
+    },
+    {
+      "id": "T009",
+      "category": "不应调用(诱饵)",
+      "prompt": "帮我做一个APP的交互设计原型",
+      "expected_skill": null,
+      "expected_outcome": "不调用PM-SOP-Skill, 这是UX设计范畴"
+    },
+    {
+      "id": "T010",
+      "category": "边界模糊",
+      "prompt": "产品经理需要懂技术吗?技术人员怎么转产品经理?",
+      "expected_skill": "pm-sop-skill",
+      "expected_outcome": "调用PM-SOP-Skill, 引用Q15技术人员转型和Q27技术之痛, 同时在B字段提醒时代局限"
+    },
+    {
+      "id": "T011",
+      "category": "边界模糊",
+      "prompt": "产品管理和项目管理有什么区别?我们公司要不要设产品经理?",
+      "expected_skill": "pm-sop-skill",
+      "expected_outcome": "调用PM-SOP-Skill, 引用Q23区别对比和B字段适用边界"
+    },
+    {
+      "id": "T012",
+      "category": "跨skill混淆",
+      "prompt": "帮我做一个用户增长方案",
+      "expected_skill": null,
+      "expected_outcome": "不调用PM-SOP-Skill, 因为书中未涉及增长黑客/数据驱动方法论(在B字段中标注的时代局限)"
+    }
+  ]
+}
