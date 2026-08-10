@@ -24,6 +24,18 @@ PM-SOP-Skill/
 
 ## 使用方法
 
+**方式一：直接让 Agent 安装（推荐）**
+
+在你的 AI Agent（如 Trae / Claude Code）中发送以下指令：
+
+```
+安装这个skill: https://github.com/Surge-Dan/PM-SOP-Skill
+```
+
+Agent 会自动克隆仓库并安装到 skills 目录。
+
+**方式二：手动安装**
+
 将 `SKILL.md` 放入你的 AI Agent 的 skills 目录（如 `~/.claude/skills/pm-sop-skill/SKILL.md`），Agent 即可在产品管理相关场景中自动调用。
 
 ## 触发场景
